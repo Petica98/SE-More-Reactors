@@ -1,0 +1,21 @@
+research_category_nukepower:
+  unlocks:
+    - action: UnlockFacility
+      id: build_power_nuke_small
+
+research_nukepower_1:
+  unlocks:
+    - action: UnlockBonus
+      id: I
+      bonus: PowerProduction
+      bonusParameter: 50
+      targets:
+        - build_power_nuke
+        
+research_nukepower_2:
+    - action: UnlockBonus
+      id: II
+      bonus: PowerProduction
+      bonusParameter: 50
+      targets:
+        - build_power_nuke_small

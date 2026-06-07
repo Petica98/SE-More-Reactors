@@ -1,0 +1,97 @@
+# SMALL CARBON POWER PLANT (GroundFacilityDescriptor)
+build_power_carbon_small:
+  name: Small Steam Generator
+  facilityType: Power
+  possiblePlacement: Surface
+  maintenanceCostPerDay: 1
+  energyConsumption: 0
+  needWorkersToWork: 5
+  specialAbility: EnergyProduction, EnergyStorage
+  specialAbilityParameter: 0
+  upkeepStacking: false
+  upkeepStackingValue: 0
+  blockStacking: false
+  canBuildBy: None
+  icon: SmallCarbonGenerator.png
+  timeToBuildInDays: 80
+  constructionEquipmentCountIsRequired: true
+  facilityItemClass: EnergyProductionFacility
+  buildCost: 0
+  buildResources:
+    id_resource_steel: 73
+    id_resource_alloy: 7
+  energyProduction: 35
+  solarPanels: false
+  windPower: false
+  geothermal: false
+  energyInput:
+    id_resource_volatile: 0.012
+    id_resource_oxygen: 0.032
+  energyStorage: 35
+  byproducts:
+    - resource: id_resource_co2
+      rate: 0.044
+      state: Gas
+  
+# SMALL Fuel POWER PLANT (GroundFacilityDescriptor)
+build_power_fuel_small:
+  name: Small Fuel Generator
+  facilityType: Power
+  possiblePlacement: Surface
+  maintenanceCostPerDay: 1
+  energyConsumption: 0
+  needWorkersToWork: 5
+  specialAbility: EnergyProduction, EnergyStorage
+  specialAbilityParameter: 0
+  upkeepStacking: false
+  upkeepStackingValue: 0
+  blockStacking: false
+  canBuildBy: None
+  icon: SmallFuelGenerator.png
+  timeToBuildInDays: 100
+  constructionEquipmentCountIsRequired: true
+  facilityItemClass: EnergyProductionFacility
+  buildCost: 0
+  buildResources:
+    id_resource_steel: 73
+    id_resource_alloy: 7
+  energyProduction: 15
+  solarPanels: false
+  windPower: false
+  geothermal: false
+  energyInput:
+    id_resource_fuel: 0.04
+  energyStorage: 15
+  resourceExplorationBonus: 1
+
+# SMALL NUCLEAR REACTOR (GroundFacilityDescriptor)
+build_power_nuke_small:
+  name: Small Nuclear Generator
+  facilityType: Power
+  possiblePlacement: Surface
+  maintenanceCostPerDay: 20
+  energyConsumption: 0
+  needWorkersToWork: 20
+  specialAbility: EnergyProduction, EnergyStorage
+  specialAbilityParameter: 0
+  upkeepStacking: false
+  upkeepStackingValue: 0
+  blockStacking: false
+  canBuildBy: None
+  isLocked: true
+  icon: SmallNukeGenerator.png
+  timeToBuildInDays: 100
+  constructionEquipmentCountIsRequired: true
+  facilityItemClass: EnergyProductionFacility
+  buildCost: 0
+  buildResources:
+    id_resource_steel: 130
+    id_resource_alloy: 20
+    id_resource_chips: 10
+  energyProduction: 50
+  solarPanels: false
+  windPower: false
+  geothermal: false
+  energyInput:
+    id_resource_uran: 0.02
+  energyStorage: 50
