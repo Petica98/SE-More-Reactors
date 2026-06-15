@@ -95,3 +95,35 @@ build_power_nuke_small:
   energyInput:
     id_resource_uran: 0.02
   energyStorage: 50
+
+# SMALL NUCLEAR REACTOR (GroundFacilityDescriptor)
+build_power_fusion_small:
+  name: Small Fusion Generator
+  facilityType: Power
+  possiblePlacement: Surface
+  maintenanceCostPerDay: 35
+  energyConsumption: 0
+  needWorkersToWork: 20
+  specialAbility: EnergyProduction, EnergyStorage
+  specialAbilityParameter: 0
+  upkeepStacking: false
+  upkeepStackingValue: 0
+  blockStacking: false
+  canBuildBy: None
+  isLocked: true
+  icon: SmallHel3Reactor.png
+  timeToBuildInDays: 120
+  constructionEquipmentCountIsRequired: true
+  facilityItemClass: EnergyProductionFacility
+  buildCost: 0
+  buildResources:
+    id_resource_steel: 30
+    id_resource_alloy: 55
+    id_resource_chips: 30
+  energyProduction: 500
+  solarPanels: false
+  windPower: false
+  geothermal: false
+  energyInput:
+    id_resource_hel3: 0.042
+  energyStorage: 500
