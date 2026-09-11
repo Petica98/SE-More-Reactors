@@ -63,6 +63,13 @@ build_power_fuel_small:
     id_resource_fuel: 0.04
   energyStorage: 15
   resourceExplorationBonus: 1
+  byproducts:
+    - resource: id_resource_water
+      rate: 0.42
+      state: Gas
+    - resource: id_resource_oxygen
+      rate: 0.02
+      state: Gas
 
 # SMALL NUCLEAR REACTOR (GroundFacilityDescriptor)
 build_power_nuke_small:
